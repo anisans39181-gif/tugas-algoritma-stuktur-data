@@ -1,0 +1,25 @@
+# Contoh List (bisa diubah)
+buah = ["apel", "pisang", "mangga"]
+
+print("List awal:", buah)
+
+# Menambah elemen
+buah.append("jeruk")
+print("Setelah append:", buah)
+
+# Mengubah elemen
+buah[1] = "apple"
+print("Setelah diubah:", buah)# Contoh Tuple (tidak bisa diubah)
+warna = ("merah", "biru", "hijau")
+
+print("Tuple:", warna)
+
+# Mengakses elemen tetap bisa
+print("Elemen index 1:", warna[1])
+
+# Mencoba mengubah elemen (akan error)
+# warna[1] = "kuning"  # ini akan menghasilkan TypeError
+
+# Menghapus elemen
+buah.remove("apel")
+print("Setelah dihapus:", buah)
